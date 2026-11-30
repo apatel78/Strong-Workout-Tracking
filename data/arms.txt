@@ -34,9 +34,9 @@ CABLE FOREARM CURL
     Set 3 ---- 6 reps ----- 65 lb
 
 HAMMER CURL (CABLE)
-  Latest Workout: 2026-11-21
+  Latest Workout: 2026-11-29
     Set 1 ---- 8 reps ----- 42.5 lb
-    Set 2 ---- 5 reps ----- 42.5 lb
+    Set 2 ---- 7 reps ----- 42.5 lb
   ---------
   Best Workout: 2026-08-12 (PR: 8 reps @ 57.5 lb)
     Set 1 ---- 8 reps ----- 57.5 lb
@@ -139,9 +139,9 @@ OVERHEAD TRICEP EXTENSION ONE ARM
     Set 2 ---- 7 reps ----- 17.5 lb
 
 OVERHEAD TRICEP EXTENSIONS (MACHINE)
-  Latest Workout: 2026-11-22
-    Set 1 ---- 8 reps ----- 70 lb
-    Set 2 ---- 6 reps ----- 70 lb
+  Latest Workout: 2026-11-29
+    Set 1 ---- 7 reps ----- 75 lb
+    Set 2 ---- 5 reps ----- 75 lb
   ---------
   Best Workout: 2026-02-04 (PR: 8 reps @ 80 lb)
     Set 1 ---- 8 reps ----- 80 lb
@@ -166,10 +166,10 @@ PREACHER CURL (MACHINE)
     Set 2 ---- 6 reps ----- 100 lb
 
 PREACHER CURL (PLATE LOADED)
-  Latest Workout: 2026-11-21
-    Set 1 ---- 8 reps ----- 60 lb
-    Set 2 ---- 7 reps ----- 60 lb
-    Set 3 ---- 6 reps ----- 45 lb
+  Latest Workout: 2026-11-29
+    Set 1 ---- 8 reps ----- 70 lb
+    Set 2 ---- 6 reps ----- 70 lb
+    Set 3 ---- 5 reps ----- 55 lb
   ---------
   Best Workout: 2026-02-03 (PR: 8 reps @ 80 lb)
     Set 1 ---- 8 reps ----- 80 lb

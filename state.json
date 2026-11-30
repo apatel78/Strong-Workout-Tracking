@@ -1,10 +1,10 @@
 {
   "continuation": null,
   "first_run": "2026-08-03T15:23:14+00:00",
-  "last_new_workout_at": "2026-11-28T16:41:43+00:00",
-  "last_run": "2026-11-29T16:48:03+00:00",
-  "last_successful_run": "2026-11-29T16:48:03+00:00",
-  "run_count": 121,
+  "last_new_workout_at": "2026-11-30T20:56:21+00:00",
+  "last_run": "2026-11-30T20:56:21+00:00",
+  "last_successful_run": "2026-11-30T20:56:21+00:00",
+  "run_count": 122,
   "seen_log_ids": [
     "009e7d07-8fe9-4931-94c8-49ed4d0b52a3",
     "01e1e438-b832-448c-baa7-9bd9140a1879",
@@ -206,6 +206,7 @@
     "d7e28931-4142-46aa-ad03-e93be32a3e68",
     "d9798e63-ca1d-4410-98bc-fa2e1486400e",
     "da6e1852-8c59-47b8-a9d8-a3723cdeda9b",
+    "e1850b93-9a56-4c5b-97af-400b1c598035",
     "e39390ee-693f-4f59-8d9c-9cf630b0d1ff",
     "e398bdcb-3b9a-4d74-aa8a-e8084a07e659",
     "e42f1bc9-a122-4b79-8e1b-54d1ee18ad18",
@@ -237,5 +238,5 @@
     "fcd180bb-a78f-4191-aa48-07b00cf0bbc8",
     "ffdaacd0-20f4-4be3-89d0-b9ad0d9e0b55"
   ],
-  "total_workouts": 230
+  "total_workouts": 231
 }
