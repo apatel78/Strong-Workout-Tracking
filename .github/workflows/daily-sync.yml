@@ -14,6 +14,10 @@ on:
         description: "Rebuild all history from scratch"
         type: boolean
         default: false
+      retry_login:
+        description: "Clear a saved MFA block and try logging in again"
+        type: boolean
+        default: false
 
 permissions:
   contents: write
@@ -45,11 +49,10 @@ jobs:
           # Required: an unrecognized device triggers an MFA email challenge.
           STRONG_DEVICE_ID: ${{ secrets.STRONG_DEVICE_ID }}
         run: |
-          if [ "${{ inputs.full_resync }}" = "true" ]; then
-            python -m strong_sync.cli sync --full-resync -v
-          else
-            python -m strong_sync.cli sync -v
-          fi
+          args="-v"
+          if [ "${{ inputs.full_resync }}" = "true" ]; then args="$args --full-resync"; fi
+          if [ "${{ inputs.retry_login }}" = "true" ]; then args="$args --retry-login"; fi
+          python -m strong_sync.cli sync $args
 
       - name: Commit and push
         # `always()` so the run counter is still committed when the sync fails.

@@ -9,7 +9,7 @@ from typing import Any
 
 from . import config, state as state_mod
 from .aggregate import ExerciseRecord, merge_sessions, records_from_dict, records_to_dict
-from .api import StrongAPIError, StrongClient
+from .api import MFARequiredError, StrongAPIError, StrongClient
 from .parsing import Metric, parse_log, parse_metric
 from .render import build_files, write_files
 
@@ -54,13 +54,33 @@ def run_sync(args: argparse.Namespace) -> int:
     continuation = None if full else st.get("continuation")
 
     fetch_error: str | None = None
+    blocked = st.get("auth_blocked")
+    if blocked and args.retry_login:
+        log.info("--retry-login given; clearing the auth block from %s.", blocked.get("since"))
+        st.pop("auth_blocked", None)
+        blocked = None
     try:
+        if blocked and not args.fixture:
+            # A previous run was answered with an MFA challenge. Logging in again
+            # would just email another code, so refuse until someone fixes the
+            # device trust and retries on purpose.
+            raise StrongAPIError(
+                f"Login skipped: Strong demanded MFA on {blocked.get('since')}, and every "
+                "further attempt emails you another code. Update STRONG_DEVICE_ID, then "
+                "run the workflow manually with 'retry_login' checked."
+            )
         if args.fixture:
             pages = load_fixture(Path(args.fixture))
             new_continuation = continuation
             log.info("Loaded %d page(s) from fixture %s", len(pages), args.fixture)
         else:
             pages, new_continuation = fetch_pages(continuation)
+    except MFARequiredError as exc:
+        fetch_error = str(exc)
+        st["auth_blocked"] = {"since": state_mod.now_iso(), "reason": "MFA_REQUIRED"}
+        log.error("Fetch failed: %s", exc)
+        log.error("Scheduled logins are now paused so no more codes are emailed.")
+        pages, new_continuation = [], continuation
     except (StrongAPIError, OSError, json.JSONDecodeError) as exc:
         fetch_error = str(exc)
         log.error("Fetch failed: %s", exc)
@@ -150,6 +170,8 @@ def main(argv: list[str] | None = None) -> int:
                       help="Print what would be written without touching any files")
     sync.add_argument("--fixture", metavar="PATH",
                       help="Read pages from a local JSON file instead of the network")
+    sync.add_argument("--retry-login", action="store_true",
+                      help="Clear a saved MFA block and attempt a real login again")
     sync.add_argument("-v", "--verbose", action="store_true")
     sync.set_defaults(func=run_sync)
 

@@ -44,9 +44,10 @@ class MFARequiredError(StrongAPIError):
             "Fix, in order of effort:\n"
             "  1. Set STRONG_DEVICE_ID to the UUID your phone sends (see your proxy\n"
             "     capture of /auth/login). A trusted device is not challenged.\n"
-            "  2. Run `python -m tools.explore mfa` to complete the challenge once\n"
-            "     interactively and save the resulting session.\n"
-            "See TESTING.md Phase 1c."
+            "  2. If the device ID is current and you are still challenged, Strong is\n"
+            "     likely scoring the GitHub runner's datacenter IP. Run the job from a\n"
+            "     self-hosted runner or a local cron instead (TESTING.md, Phase 1).\n"
+            "Then dispatch the workflow manually with 'retry_login' checked."
         )
 
 
