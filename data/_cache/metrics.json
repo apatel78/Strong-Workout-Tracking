@@ -191,10 +191,6 @@
     "body_part_raw": "core",
     "name": "Side Bend (Band)"
   },
-  "3c226a8c-4399-4d98-a1fa-339e1672a163": {
-    "body_part_raw": "chest",
-    "name": "Chest Press (Band)"
-  },
   "3d2c4225-a113-4501-bf6b-abe7503dee9e": {
     "body_part_raw": "core",
     "name": "Reverse Plank"
@@ -403,10 +399,6 @@
     "body_part_raw": "legs",
     "name": "Calf Press on Leg Press"
   },
-  "828ec5b3-fc2f-4f29-b372-607dde9c799a": {
-    "body_part_raw": "back",
-    "name": "Bent Over Row (Band)"
-  },
   "8304df34-df61-423e-a9c9-f0cce6f16428": {
     "body_part_raw": "arms",
     "name": "Seated Palms Up Wrist Curl (Dumbbell)"
@@ -574,10 +566,6 @@
   "b710665a-f88e-4d31-99bf-5ecb7b5f6500": {
     "body_part_raw": "chest",
     "name": "Iso-Lateral Chest Press (Machine)"
-  },
-  "b820cd1b-1eff-46c5-80b6-12055f927082": {
-    "body_part_raw": "chest",
-    "name": "Chest Fly (Dumbbell)"
   },
   "b825837f-54a9-4aeb-a156-2aa0c5731d93": {
     "body_part_raw": "legs",

@@ -1360,49 +1360,6 @@
     },
     "metric_id": "4bfc4dde-bd3d-4495-920d-eb646764e4de"
   },
-  "5819ecdc-a430-47fd-984d-9b221bb337ea": {
-    "best": {
-      "date": "2024-08-18T15:49:51.009000+00:00",
-      "log_id": "92aa9aa5-d586-457c-b56d-5bf57f6e2c5b",
-      "metric_id": "5819ecdc-a430-47fd-984d-9b221bb337ea",
-      "name_hint": null,
-      "sets": [
-        {
-          "index": 1,
-          "is_warmup": false,
-          "reps": 7,
-          "weight": 60.0
-        },
-        {
-          "index": 2,
-          "is_warmup": false,
-          "reps": 5,
-          "weight": 60.0
-        }
-      ]
-    },
-    "latest": {
-      "date": "2024-08-18T15:49:51.009000+00:00",
-      "log_id": "92aa9aa5-d586-457c-b56d-5bf57f6e2c5b",
-      "metric_id": "5819ecdc-a430-47fd-984d-9b221bb337ea",
-      "name_hint": null,
-      "sets": [
-        {
-          "index": 1,
-          "is_warmup": false,
-          "reps": 7,
-          "weight": 60.0
-        },
-        {
-          "index": 2,
-          "is_warmup": false,
-          "reps": 5,
-          "weight": 60.0
-        }
-      ]
-    },
-    "metric_id": "5819ecdc-a430-47fd-984d-9b221bb337ea"
-  },
   "5c369aeb-79ae-4fa8-80dc-156e41248f47": {
     "best": {
       "date": "2026-08-20T16:48:13.095000+00:00",
@@ -1583,22 +1540,22 @@
   },
   "6ea51a45-0e8c-4a65-88cd-b6afd52902e7": {
     "best": {
-      "date": "2024-08-24T15:14:56.415000+00:00",
-      "log_id": "66642907-ffea-4d5b-8287-7701eae1d107",
+      "date": "2025-07-16T17:07:30.047000+00:00",
+      "log_id": "7e376076-8bc7-4212-a04a-03d6e294a91b",
       "metric_id": "6ea51a45-0e8c-4a65-88cd-b6afd52902e7",
       "name_hint": null,
       "sets": [
         {
           "index": 1,
           "is_warmup": false,
-          "reps": 5,
-          "weight": 100.0
+          "reps": 8,
+          "weight": 90.0
         },
         {
           "index": 2,
           "is_warmup": false,
-          "reps": 5,
-          "weight": 100.0
+          "reps": 6,
+          "weight": 90.0
         }
       ]
     },
@@ -1721,49 +1678,6 @@
       ]
     },
     "metric_id": "72b896d3-9fcd-4b30-9fa8-7df6292239a4"
-  },
-  "737d7664-5231-44f9-a112-a4c087f67675": {
-    "best": {
-      "date": "2024-06-14T13:28:31.418000+00:00",
-      "log_id": "2e99509d-378f-4000-b868-085eba5a136f",
-      "metric_id": "737d7664-5231-44f9-a112-a4c087f67675",
-      "name_hint": null,
-      "sets": [
-        {
-          "index": 1,
-          "is_warmup": false,
-          "reps": 7,
-          "weight": 47.5
-        },
-        {
-          "index": 2,
-          "is_warmup": false,
-          "reps": 5,
-          "weight": 47.5
-        }
-      ]
-    },
-    "latest": {
-      "date": "2024-06-14T13:28:31.418000+00:00",
-      "log_id": "2e99509d-378f-4000-b868-085eba5a136f",
-      "metric_id": "737d7664-5231-44f9-a112-a4c087f67675",
-      "name_hint": null,
-      "sets": [
-        {
-          "index": 1,
-          "is_warmup": false,
-          "reps": 7,
-          "weight": 47.5
-        },
-        {
-          "index": 2,
-          "is_warmup": false,
-          "reps": 5,
-          "weight": 47.5
-        }
-      ]
-    },
-    "metric_id": "737d7664-5231-44f9-a112-a4c087f67675"
   },
   "74b44a29-ed5f-4cc1-bae5-7349ce4f3872": {
     "best": {
@@ -1902,22 +1816,28 @@
   },
   "7d1df88e-8610-495b-83a3-d68aabbfee8a": {
     "best": {
-      "date": "2024-06-17T12:40:55.344000+00:00",
-      "log_id": "3646fe95-133e-4829-b538-cd46fb420343",
+      "date": "2026-02-02T17:39:29.553000+00:00",
+      "log_id": "84a68096-5f4d-4d12-9fdf-4f93399513a3",
       "metric_id": "7d1df88e-8610-495b-83a3-d68aabbfee8a",
       "name_hint": null,
       "sets": [
         {
           "index": 1,
           "is_warmup": false,
-          "reps": 8,
-          "weight": 180.0
+          "reps": 9,
+          "weight": 160.0
         },
         {
           "index": 2,
           "is_warmup": false,
+          "reps": 8,
+          "weight": 160.0
+        },
+        {
+          "index": 3,
+          "is_warmup": false,
           "reps": 6,
-          "weight": 180.0
+          "weight": 160.0
         }
       ]
     },
@@ -2317,49 +2237,6 @@
     },
     "metric_id": "9274a2a9-0fcf-4b70-80db-23c935a46f1e"
   },
-  "92dc278f-adbd-4651-ae32-cee15afbd31a": {
-    "best": {
-      "date": "2024-07-01T12:25:03.944000+00:00",
-      "log_id": "b96246c3-d080-4c3c-8574-b03e39b89b9a",
-      "metric_id": "92dc278f-adbd-4651-ae32-cee15afbd31a",
-      "name_hint": null,
-      "sets": [
-        {
-          "index": 1,
-          "is_warmup": false,
-          "reps": 7,
-          "weight": 17.5
-        },
-        {
-          "index": 2,
-          "is_warmup": false,
-          "reps": 5,
-          "weight": 17.5
-        }
-      ]
-    },
-    "latest": {
-      "date": "2024-07-01T12:25:03.944000+00:00",
-      "log_id": "b96246c3-d080-4c3c-8574-b03e39b89b9a",
-      "metric_id": "92dc278f-adbd-4651-ae32-cee15afbd31a",
-      "name_hint": null,
-      "sets": [
-        {
-          "index": 1,
-          "is_warmup": false,
-          "reps": 7,
-          "weight": 17.5
-        },
-        {
-          "index": 2,
-          "is_warmup": false,
-          "reps": 5,
-          "weight": 17.5
-        }
-      ]
-    },
-    "metric_id": "92dc278f-adbd-4651-ae32-cee15afbd31a"
-  },
   "93d038a6-92fc-484d-a948-9fad070ff5b1": {
     "best": {
       "date": "2026-10-13T23:15:18.294000+00:00",
@@ -2448,22 +2325,22 @@
   },
   "a1a2e548-62a2-49cf-b310-36f4b20b961b": {
     "best": {
-      "date": "2024-06-06T12:47:22.588000+00:00",
-      "log_id": "6a5807c3-e2c7-440d-82e7-3cdee3828dc2",
+      "date": "2024-10-29T12:19:18.335000+00:00",
+      "log_id": "7fc7eec6-6e2a-4312-8e03-a836814d62fd",
       "metric_id": "a1a2e548-62a2-49cf-b310-36f4b20b961b",
       "name_hint": null,
       "sets": [
         {
           "index": 1,
           "is_warmup": false,
-          "reps": 5,
-          "weight": 25.0
+          "reps": 8,
+          "weight": 20.0
         },
         {
           "index": 2,
           "is_warmup": false,
-          "reps": 5,
-          "weight": 25.0
+          "reps": 7,
+          "weight": 20.0
         }
       ]
     },
@@ -2767,8 +2644,8 @@
   },
   "a8eb5de6-5b77-4e81-adab-0835729506c7": {
     "best": {
-      "date": "2024-08-24T15:14:56.415000+00:00",
-      "log_id": "66642907-ffea-4d5b-8287-7701eae1d107",
+      "date": "2026-06-30T00:21:17.383000+00:00",
+      "log_id": "9862ca9b-44c6-41f6-95d3-f9f68ce6ab76",
       "metric_id": "a8eb5de6-5b77-4e81-adab-0835729506c7",
       "name_hint": null,
       "sets": [
@@ -2776,12 +2653,12 @@
           "index": 1,
           "is_warmup": false,
           "reps": 8,
-          "weight": 110.0
+          "weight": 100.0
         },
         {
           "index": 2,
           "is_warmup": false,
-          "reps": 6,
+          "reps": 5,
           "weight": 100.0
         }
       ]
@@ -2807,49 +2684,6 @@
       ]
     },
     "metric_id": "a8eb5de6-5b77-4e81-adab-0835729506c7"
-  },
-  "adb75e5a-c873-4f57-bdf0-0043710ba90d": {
-    "best": {
-      "date": "2024-06-09T13:20:16.572000+00:00",
-      "log_id": "f0add2df-de10-4ea5-95ac-761065d1da21",
-      "metric_id": "adb75e5a-c873-4f57-bdf0-0043710ba90d",
-      "name_hint": null,
-      "sets": [
-        {
-          "index": 1,
-          "is_warmup": false,
-          "reps": 4,
-          "weight": 0.0
-        },
-        {
-          "index": 2,
-          "is_warmup": false,
-          "reps": 3,
-          "weight": 0.0
-        }
-      ]
-    },
-    "latest": {
-      "date": "2024-06-15T14:47:23.029000+00:00",
-      "log_id": "bf6eceab-3c23-40c3-a5f4-97990c63e5fb",
-      "metric_id": "adb75e5a-c873-4f57-bdf0-0043710ba90d",
-      "name_hint": null,
-      "sets": [
-        {
-          "index": 1,
-          "is_warmup": false,
-          "reps": 3,
-          "weight": 0.0
-        },
-        {
-          "index": 2,
-          "is_warmup": false,
-          "reps": 2,
-          "weight": 0.0
-        }
-      ]
-    },
-    "metric_id": "adb75e5a-c873-4f57-bdf0-0043710ba90d"
   },
   "ae345023-155f-4c14-b6e9-fcafc87619e3": {
     "best": {
@@ -2951,8 +2785,8 @@
   },
   "b2f5a8c1-b66a-4b4f-8f2a-72fbf578d943": {
     "best": {
-      "date": "2024-06-08T14:12:20.420000+00:00",
-      "log_id": "6da299d9-0153-4a7b-a36f-b7b08b7a9b53",
+      "date": "2026-08-11T17:09:14.543000+00:00",
+      "log_id": "6c955252-78a2-4fc5-96b4-837aa6f8d465",
       "metric_id": "b2f5a8c1-b66a-4b4f-8f2a-72fbf578d943",
       "name_hint": null,
       "sets": [
@@ -2960,13 +2794,13 @@
           "index": 1,
           "is_warmup": false,
           "reps": 9,
-          "weight": 100.0
+          "weight": 105.0
         },
         {
           "index": 2,
           "is_warmup": false,
-          "reps": 7,
-          "weight": 115.0
+          "reps": 6,
+          "weight": 105.0
         }
       ]
     },
@@ -3356,22 +3190,22 @@
   },
   "c47d1f28-8cda-4f4b-bd02-034e5ec7f9fd": {
     "best": {
-      "date": "2024-06-05T12:10:07.314000+00:00",
-      "log_id": "37e67717-8ad4-4306-bca4-7e012c6d168c",
+      "date": "2024-09-25T12:23:42.920000+00:00",
+      "log_id": "9d98546d-2b75-4903-af71-00904d8cc21e",
       "metric_id": "c47d1f28-8cda-4f4b-bd02-034e5ec7f9fd",
       "name_hint": null,
       "sets": [
         {
           "index": 1,
           "is_warmup": false,
-          "reps": 4,
-          "weight": 80.0
+          "reps": 9,
+          "weight": 75.0
         },
         {
           "index": 2,
           "is_warmup": false,
-          "reps": 5,
-          "weight": 70.0
+          "reps": 4,
+          "weight": 75.0
         }
       ]
     },
@@ -3644,28 +3478,28 @@
   },
   "d0972486-fcaa-40f3-b126-61a6d27e8c0e": {
     "best": {
-      "date": "2024-06-10T12:59:30.736000+00:00",
-      "log_id": "2c5fe90b-0c57-45e6-a8f1-581958b129dc",
+      "date": "2024-12-02T13:25:55.881000+00:00",
+      "log_id": "1836b740-728e-4de7-ac79-7651c8e56193",
       "metric_id": "d0972486-fcaa-40f3-b126-61a6d27e8c0e",
       "name_hint": null,
       "sets": [
         {
           "index": 1,
           "is_warmup": false,
-          "reps": 10,
-          "weight": 60.0
+          "reps": 8,
+          "weight": 57.5
         },
         {
           "index": 2,
           "is_warmup": false,
-          "reps": 6,
-          "weight": 65.0
+          "reps": 7,
+          "weight": 57.5
         },
         {
           "index": 3,
           "is_warmup": false,
           "reps": 6,
-          "weight": 65.0
+          "weight": 57.5
         }
       ]
     },
@@ -3877,22 +3711,28 @@
   },
   "eb3c99fb-5073-444a-925d-2975913d98f6": {
     "best": {
-      "date": "2024-06-24T14:02:48.887000+00:00",
-      "log_id": "c8363d87-bd69-4f0b-ac2d-7b724fb5663e",
+      "date": "2025-06-28T16:45:57.668000+00:00",
+      "log_id": "56dd0bde-89eb-4bac-b7a7-731458d3da1a",
       "metric_id": "eb3c99fb-5073-444a-925d-2975913d98f6",
       "name_hint": null,
       "sets": [
         {
           "index": 1,
           "is_warmup": false,
-          "reps": 8,
+          "reps": 9,
           "weight": 70.0
         },
         {
           "index": 2,
           "is_warmup": false,
-          "reps": 6,
-          "weight": 75.0
+          "reps": 8,
+          "weight": 70.0
+        },
+        {
+          "index": 3,
+          "is_warmup": false,
+          "reps": 7,
+          "weight": 70.0
         }
       ]
     },
@@ -3969,21 +3809,21 @@
   },
   "f5250b2b-dffc-469b-bcd9-6c5d6724b848": {
     "best": {
-      "date": "2024-06-28T12:43:52.331000+00:00",
-      "log_id": "1c996bc8-80d2-49ba-939b-d89de215f5ce",
+      "date": "2024-10-24T12:13:44.448000+00:00",
+      "log_id": "4e8abceb-5c2c-4baf-95a3-39e105640d87",
       "metric_id": "f5250b2b-dffc-469b-bcd9-6c5d6724b848",
       "name_hint": null,
       "sets": [
         {
           "index": 1,
           "is_warmup": false,
-          "reps": 8,
-          "weight": 75.0
+          "reps": 9,
+          "weight": 70.0
         },
         {
           "index": 2,
           "is_warmup": false,
-          "reps": 6,
+          "reps": 5,
           "weight": 75.0
         }
       ]

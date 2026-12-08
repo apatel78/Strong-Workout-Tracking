@@ -28,10 +28,10 @@ CABLE FOREARM CURL
     Set 2 ---- 7 reps ----- 60 lb
     Set 3 ---- 6 reps ----- 60 lb
   ---------
-  Best Workout: 2024-06-10 (PR: 6 reps @ 65 lb)
-    Set 1 ---- 10 reps ----- 60 lb
-    Set 2 ---- 6 reps ----- 65 lb
-    Set 3 ---- 6 reps ----- 65 lb
+  Best Workout: 2025-04-26 (PR: 8 reps @ 60 lb)
+    Set 1 ---- 8 reps ----- 60 lb
+    Set 2 ---- 7 reps ----- 60 lb
+    Set 3 ---- 6 reps ----- 60 lb
 
 HAMMER CURL (CABLE)
   Latest Workout: 2026-11-29
@@ -56,18 +56,18 @@ HAMMER CURL PREACHER (MACHINE)
     Set 1 ---- 8 reps ----- 90 lb
     Set 2 ---- 6 reps ----- 90 lb
   ---------
-  Best Workout: 2024-08-24 (PR: 5 reps @ 100 lb)
-    Set 1 ---- 5 reps ----- 100 lb
-    Set 2 ---- 5 reps ----- 100 lb
+  Best Workout: 2025-07-16 (PR: 8 reps @ 90 lb)
+    Set 1 ---- 8 reps ----- 90 lb
+    Set 2 ---- 6 reps ----- 90 lb
 
 HAMMER CURL PREACHER (PLATE LOADED)
   Latest Workout: 2026-09-25
     Set 1 ---- 8 reps ----- 70 lb
     Set 2 ---- 4 reps ----- 70 lb
   ---------
-  Best Workout: 2024-06-05 (PR: 4 reps @ 80 lb)
-    Set 1 ---- 4 reps ----- 80 lb
-    Set 2 ---- 5 reps ----- 70 lb
+  Best Workout: 2024-09-25 (PR: 9 reps @ 75 lb)
+    Set 1 ---- 9 reps ----- 75 lb
+    Set 2 ---- 4 reps ----- 75 lb
 
 HAMMER CURL PREACHER (PLATES)
   Latest Workout: 2025-05-06
@@ -161,9 +161,9 @@ PREACHER CURL (MACHINE)
     Set 1 ---- 8 reps ----- 100 lb
     Set 2 ---- 5 reps ----- 100 lb
   ---------
-  Best Workout: 2024-08-24 (PR: 8 reps @ 110 lb)
-    Set 1 ---- 8 reps ----- 110 lb
-    Set 2 ---- 6 reps ----- 100 lb
+  Best Workout: 2026-06-30 (PR: 8 reps @ 100 lb)
+    Set 1 ---- 8 reps ----- 100 lb
+    Set 2 ---- 5 reps ----- 100 lb
 
 PREACHER CURL (PLATE LOADED)
   Latest Workout: 2026-11-29
