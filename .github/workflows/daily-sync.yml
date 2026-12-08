@@ -31,6 +31,12 @@ jobs:
     runs-on: ubuntu-latest
     steps:
       - uses: actions/checkout@v4
+        with:
+          # Without this, checkout uses the commit the run was created on. A
+          # re-run, or a run queued behind another one, then starts from an
+          # old state.json: it loses the MFA block (and emails you a code)
+          # and later conflicts with the commit the newer run pushed.
+          ref: ${{ github.ref_name }}
 
       - uses: actions/setup-python@v5
         with:
@@ -88,7 +94,15 @@ jobs:
           git commit -m "chore: strong sync $(date -u +%Y-%m-%d)"
 
           for i in 1 2 3; do
-            if git pull --rebase --autostash && git push; then
+            if ! git pull --rebase --autostash; then
+              # A conflict here means another run committed state.json/data
+              # while this one ran. Retrying can't fix that, and a half-done
+              # rebase breaks every later git command, so stop cleanly.
+              git rebase --abort || true
+              echo "::error::Another run pushed newer state while this one ran; not overwriting it."
+              exit 1
+            fi
+            if git push; then
               echo "Pushed as $(git log -1 --pretty='%an <%ae>')"
               exit 0
             fi
