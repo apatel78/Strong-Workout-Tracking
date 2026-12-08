@@ -14,10 +14,6 @@ on:
         description: "Rebuild all history from scratch"
         type: boolean
         default: false
-      retry_login:
-        description: "Clear a saved MFA block and try logging in again"
-        type: boolean
-        default: false
 
 permissions:
   contents: write
@@ -34,8 +30,7 @@ jobs:
         with:
           # Without this, checkout uses the commit the run was created on. A
           # re-run, or a run queued behind another one, then starts from an
-          # old state.json: it loses the MFA block (and emails you a code)
-          # and later conflicts with the commit the newer run pushed.
+          # old state.json and later conflicts with the commit the newer run pushed.
           ref: ${{ github.ref_name }}
 
       - uses: actions/setup-python@v5
@@ -54,11 +49,20 @@ jobs:
           STRONG_PASSWORD: ${{ secrets.STRONG_PASSWORD }}
           # Required: an unrecognized device triggers an MFA email challenge.
           STRONG_DEVICE_ID: ${{ secrets.STRONG_DEVICE_ID }}
+          # Optional: when Strong demands MFA, the sync reads the code from the
+          # "Strong Verification Code" email (noreply@strongapp.io) over IMAP and
+          # submits it. Use an app password, never your real mail password.
+          # Leave unset to fail on MFA instead.
+          MFA_IMAP_USER: ${{ secrets.MFA_IMAP_USER }}
+          MFA_IMAP_PASSWORD: ${{ secrets.MFA_IMAP_PASSWORD }}
+          MFA_IMAP_HOST: ${{ vars.MFA_IMAP_HOST }}
+          MFA_IMAP_FOLDER: ${{ vars.MFA_IMAP_FOLDER }}
         run: |
-          args="-v"
-          if [ "${{ inputs.full_resync }}" = "true" ]; then args="$args --full-resync"; fi
-          if [ "${{ inputs.retry_login }}" = "true" ]; then args="$args --retry-login"; fi
-          python -m strong_sync.cli sync $args
+          if [ "${{ inputs.full_resync }}" = "true" ]; then
+            python -m strong_sync.cli sync --full-resync -v
+          else
+            python -m strong_sync.cli sync -v
+          fi
 
       - name: Commit and push
         # `always()` so the run counter is still committed when the sync fails.
