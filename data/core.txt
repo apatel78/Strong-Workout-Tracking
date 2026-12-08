@@ -1,8 +1,8 @@
 CORE
 ====
 CRUNCH (MACHINE)
-  Latest Workout: 2026-11-27
-    Set 1 ---- 8 reps ----- 25 lb
+  Latest Workout: 2026-12-08
+    Set 1 ---- 6 reps ----- 25 lb
     Set 2 ---- 7 reps ----- 25 lb
   ---------
   Best Workout: 2025-05-31 (PR: 9 reps @ 110 lb)
