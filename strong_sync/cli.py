@@ -180,6 +180,10 @@ def main(argv: list[str] | None = None) -> int:
         level=logging.DEBUG if getattr(args, "verbose", False) else logging.INFO,
         format="%(levelname)s %(message)s",
     )
+    # urllib3's DEBUG lines print the bare API hostname ("Starting new HTTPS
+    # connection (1): host:443"). GitHub only masks the exact secret value
+    # (with https://), so the host would leak into public Actions logs.
+    logging.getLogger("urllib3").setLevel(logging.WARNING)
     return args.func(args)
 
 
