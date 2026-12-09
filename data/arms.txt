@@ -61,9 +61,9 @@ HAMMER CURL PREACHER (MACHINE)
     Set 2 ---- 6 reps ----- 90 lb
 
 HAMMER CURL PREACHER (PLATE LOADED)
-  Latest Workout: 2026-09-25
-    Set 1 ---- 8 reps ----- 70 lb
-    Set 2 ---- 4 reps ----- 70 lb
+  Latest Workout: 2026-12-09
+    Set 1 ---- 9 reps ----- 60 lb
+    Set 2 ---- 7 reps ----- 60 lb
   ---------
   Best Workout: 2024-09-25 (PR: 9 reps @ 75 lb)
     Set 1 ---- 9 reps ----- 75 lb
@@ -166,10 +166,9 @@ PREACHER CURL (MACHINE)
     Set 2 ---- 5 reps ----- 100 lb
 
 PREACHER CURL (PLATE LOADED)
-  Latest Workout: 2026-11-29
+  Latest Workout: 2026-12-09
     Set 1 ---- 8 reps ----- 70 lb
     Set 2 ---- 6 reps ----- 70 lb
-    Set 3 ---- 5 reps ----- 55 lb
   ---------
   Best Workout: 2026-02-03 (PR: 8 reps @ 80 lb)
     Set 1 ---- 8 reps ----- 80 lb
