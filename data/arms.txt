@@ -139,9 +139,9 @@ OVERHEAD TRICEP EXTENSION ONE ARM
     Set 2 ---- 7 reps ----- 17.5 lb
 
 OVERHEAD TRICEP EXTENSIONS (MACHINE)
-  Latest Workout: 2026-11-29
+  Latest Workout: 2026-12-10
     Set 1 ---- 7 reps ----- 75 lb
-    Set 2 ---- 5 reps ----- 75 lb
+    Set 2 ---- 3 reps ----- 75 lb
   ---------
   Best Workout: 2026-02-04 (PR: 8 reps @ 80 lb)
     Set 1 ---- 8 reps ----- 80 lb
@@ -242,6 +242,17 @@ TRICEPS PUSHDOWN (CABLE - STRAIGHT BAR)
     Set 1 ---- 10 reps ----- 55 lb
     Set 2 ---- 6 reps ----- 57.5 lb
     Set 3 ---- 4 reps ----- 57.5 lb
+
+UPWARDS WRIST CURL (DUMBBELL)
+  Latest Workout: 2026-12-10
+    Set 1 ---- 14 reps ----- 7.5 lb
+    Set 2 ---- 9 reps ----- 7.5 lb
+    Set 3 ---- 8 reps ----- 7.5 lb
+  ---------
+  Best Workout: 2026-12-10 (PR: 14 reps @ 7.5 lb)
+    Set 1 ---- 14 reps ----- 7.5 lb
+    Set 2 ---- 9 reps ----- 7.5 lb
+    Set 3 ---- 8 reps ----- 7.5 lb
 
 WRIST CURL (BARBELL)
   Latest Workout: 2025-05-22

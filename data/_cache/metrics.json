@@ -711,6 +711,10 @@
     "body_part_raw": "arms",
     "name": "Reverse Curl (Dumbbell)"
   },
+  "e533f052-74e7-4597-ae22-6a1a247134d9": {
+    "body_part_raw": "arms",
+    "name": "Upwards Wrist Curl (Cable)"
+  },
   "e676f31d-5fa2-4a61-bed6-af0ff6c17c77": {
     "body_part_raw": "full-body",
     "name": "Kettlebell Turkish Get Up"
@@ -794,6 +798,10 @@
   "fc97c865-facf-4eda-8159-82aa906175c5": {
     "body_part_raw": "legs",
     "name": "Standing Inwards Calf Raise (Smith Machine)"
+  },
+  "fdf8dde4-9cb3-4e77-8b27-099973850f79": {
+    "body_part_raw": "arms",
+    "name": "Upwards Wrist Curl (Dumbbell)"
   },
   "fe4e5949-5f51-4c60-a31f-b45bd9ad8023": {
     "body_part_raw": "legs",
