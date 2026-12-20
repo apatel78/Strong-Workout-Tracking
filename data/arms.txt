@@ -34,7 +34,7 @@ CABLE FOREARM CURL
     Set 3 ---- 6 reps ----- 60 lb
 
 HAMMER CURL (CABLE)
-  Latest Workout: 2026-11-29
+  Latest Workout: 2026-12-19
     Set 1 ---- 8 reps ----- 42.5 lb
     Set 2 ---- 7 reps ----- 42.5 lb
   ---------
@@ -166,7 +166,7 @@ PREACHER CURL (MACHINE)
     Set 2 ---- 5 reps ----- 100 lb
 
 PREACHER CURL (PLATE LOADED)
-  Latest Workout: 2026-12-09
+  Latest Workout: 2026-12-19
     Set 1 ---- 8 reps ----- 70 lb
     Set 2 ---- 6 reps ----- 70 lb
   ---------

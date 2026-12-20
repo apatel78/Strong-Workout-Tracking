@@ -573,8 +573,8 @@
       ]
     },
     "latest": {
-      "date": "2026-12-09T19:02:00.205000+00:00",
-      "log_id": "5f713b83-040f-4c33-9754-411f89632c82",
+      "date": "2026-12-19T18:05:24.437000+00:00",
+      "log_id": "3487b890-a98b-46a0-9798-f3b56cf3e6b6",
       "metric_id": "2558766f-8f9a-49da-b336-b2c19c0446b8",
       "name_hint": null,
       "sets": [
@@ -1186,8 +1186,8 @@
       ]
     },
     "latest": {
-      "date": "2026-11-29T16:25:01.470000+00:00",
-      "log_id": "e1850b93-9a56-4c5b-97af-400b1c598035",
+      "date": "2026-12-19T18:05:24.437000+00:00",
+      "log_id": "3487b890-a98b-46a0-9798-f3b56cf3e6b6",
       "metric_id": "4a304d9a-9a7a-440f-bb9a-9fd5cde6b590",
       "name_hint": null,
       "sets": [
@@ -1505,21 +1505,21 @@
       ]
     },
     "latest": {
-      "date": "2026-12-09T19:02:00.205000+00:00",
-      "log_id": "5f713b83-040f-4c33-9754-411f89632c82",
+      "date": "2026-12-19T18:05:24.437000+00:00",
+      "log_id": "3487b890-a98b-46a0-9798-f3b56cf3e6b6",
       "metric_id": "6ae27da7-92b9-4af9-b2a9-e0afd827c188",
       "name_hint": null,
       "sets": [
         {
           "index": 1,
           "is_warmup": false,
-          "reps": 7,
+          "reps": 8,
           "weight": 95.0
         },
         {
           "index": 2,
           "is_warmup": false,
-          "reps": 5,
+          "reps": 6,
           "weight": 95.0
         }
       ]
@@ -1646,8 +1646,8 @@
       ]
     },
     "latest": {
-      "date": "2026-11-21T16:35:18.754000+00:00",
-      "log_id": "137b5df6-af67-450a-8c8a-a39e32c5190d",
+      "date": "2026-12-19T18:05:24.437000+00:00",
+      "log_id": "3487b890-a98b-46a0-9798-f3b56cf3e6b6",
       "metric_id": "72b896d3-9fcd-4b30-9fa8-7df6292239a4",
       "name_hint": null,
       "sets": [
@@ -2456,15 +2456,15 @@
       ]
     },
     "latest": {
-      "date": "2026-12-09T19:02:00.205000+00:00",
-      "log_id": "5f713b83-040f-4c33-9754-411f89632c82",
+      "date": "2026-12-19T18:05:24.437000+00:00",
+      "log_id": "3487b890-a98b-46a0-9798-f3b56cf3e6b6",
       "metric_id": "a60fd1af-31d7-4235-92cd-57f76d1c39e9",
       "name_hint": null,
       "sets": [
         {
           "index": 1,
           "is_warmup": false,
-          "reps": 7,
+          "reps": 9,
           "weight": 150.0
         },
         {
@@ -3376,8 +3376,8 @@
       ]
     },
     "latest": {
-      "date": "2026-12-09T19:02:00.205000+00:00",
-      "log_id": "5f713b83-040f-4c33-9754-411f89632c82",
+      "date": "2026-12-19T18:05:24.437000+00:00",
+      "log_id": "3487b890-a98b-46a0-9798-f3b56cf3e6b6",
       "metric_id": "caa35db9-e106-4915-840c-e7205f6e7228",
       "name_hint": null,
       "sets": [
@@ -3390,7 +3390,7 @@
         {
           "index": 2,
           "is_warmup": false,
-          "reps": 5,
+          "reps": 6,
           "weight": 55.0
         }
       ]
@@ -3572,15 +3572,15 @@
       ]
     },
     "latest": {
-      "date": "2026-12-09T19:02:00.205000+00:00",
-      "log_id": "5f713b83-040f-4c33-9754-411f89632c82",
+      "date": "2026-12-19T18:05:24.437000+00:00",
+      "log_id": "3487b890-a98b-46a0-9798-f3b56cf3e6b6",
       "metric_id": "d3f21789-0e0c-4c2a-a633-3617f383a11d",
       "name_hint": null,
       "sets": [
         {
           "index": 1,
           "is_warmup": false,
-          "reps": 8,
+          "reps": 7,
           "weight": 95.0
         },
         {
@@ -3742,8 +3742,8 @@
   },
   "f34684d5-d967-48fd-8e8f-89d4e5ac5ca9": {
     "best": {
-      "date": "2026-10-06T17:38:56.823000+00:00",
-      "log_id": "17ee5e0b-196f-4733-a1c2-d81e3961ba31",
+      "date": "2026-12-19T18:05:24.437000+00:00",
+      "log_id": "3487b890-a98b-46a0-9798-f3b56cf3e6b6",
       "metric_id": "f34684d5-d967-48fd-8e8f-89d4e5ac5ca9",
       "name_hint": null,
       "sets": [
@@ -3762,21 +3762,21 @@
       ]
     },
     "latest": {
-      "date": "2026-12-09T19:02:00.205000+00:00",
-      "log_id": "5f713b83-040f-4c33-9754-411f89632c82",
+      "date": "2026-12-19T18:05:24.437000+00:00",
+      "log_id": "3487b890-a98b-46a0-9798-f3b56cf3e6b6",
       "metric_id": "f34684d5-d967-48fd-8e8f-89d4e5ac5ca9",
       "name_hint": null,
       "sets": [
         {
           "index": 1,
           "is_warmup": false,
-          "reps": 8,
+          "reps": 9,
           "weight": 80.0
         },
         {
           "index": 2,
           "is_warmup": false,
-          "reps": 6,
+          "reps": 7,
           "weight": 80.0
         }
       ]
