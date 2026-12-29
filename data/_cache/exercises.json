@@ -44,42 +44,42 @@
   },
   "10130e30-5497-42c0-9e92-de3dd386d809": {
     "best": {
-      "date": "2026-12-10T20:17:13.823000+00:00",
-      "log_id": "5d672e70-c687-41d3-af2e-8828c5e43e4c",
+      "date": "2026-12-20T15:31:12.151000+00:00",
+      "log_id": "68132907-c930-4630-b7b0-ba961edadadf",
       "metric_id": "10130e30-5497-42c0-9e92-de3dd386d809",
       "name_hint": null,
       "sets": [
         {
           "index": 1,
           "is_warmup": false,
-          "reps": 9,
-          "weight": 14.0
+          "reps": 8,
+          "weight": 15.5
         },
         {
           "index": 2,
           "is_warmup": false,
-          "reps": 7,
-          "weight": 14.0
+          "reps": 5,
+          "weight": 15.5
         }
       ]
     },
     "latest": {
-      "date": "2026-12-10T20:17:13.823000+00:00",
-      "log_id": "5d672e70-c687-41d3-af2e-8828c5e43e4c",
+      "date": "2026-12-20T15:31:12.151000+00:00",
+      "log_id": "68132907-c930-4630-b7b0-ba961edadadf",
       "metric_id": "10130e30-5497-42c0-9e92-de3dd386d809",
       "name_hint": null,
       "sets": [
         {
           "index": 1,
           "is_warmup": false,
-          "reps": 9,
-          "weight": 14.0
+          "reps": 8,
+          "weight": 15.5
         },
         {
           "index": 2,
           "is_warmup": false,
-          "reps": 7,
-          "weight": 14.0
+          "reps": 5,
+          "weight": 15.5
         }
       ]
     },
@@ -228,41 +228,41 @@
   },
   "15a4e0cd-bec7-4939-8712-0ea41af6d2da": {
     "best": {
-      "date": "2026-08-05T16:08:22.073000+00:00",
-      "log_id": "c6458f41-cb16-4117-86b8-dd7641d63e40",
+      "date": "2026-12-22T21:02:03.019000+00:00",
+      "log_id": "0ad6b19f-ce7d-46d3-9612-53c0f99dacaa",
       "metric_id": "15a4e0cd-bec7-4939-8712-0ea41af6d2da",
       "name_hint": null,
       "sets": [
         {
           "index": 1,
           "is_warmup": false,
-          "reps": 8,
+          "reps": 9,
           "weight": 50.0
         },
         {
           "index": 2,
           "is_warmup": false,
-          "reps": 6,
+          "reps": 7,
           "weight": 50.0
         }
       ]
     },
     "latest": {
-      "date": "2026-08-05T16:08:22.073000+00:00",
-      "log_id": "c6458f41-cb16-4117-86b8-dd7641d63e40",
+      "date": "2026-12-22T21:02:03.019000+00:00",
+      "log_id": "0ad6b19f-ce7d-46d3-9612-53c0f99dacaa",
       "metric_id": "15a4e0cd-bec7-4939-8712-0ea41af6d2da",
       "name_hint": null,
       "sets": [
         {
           "index": 1,
           "is_warmup": false,
-          "reps": 8,
+          "reps": 9,
           "weight": 50.0
         },
         {
           "index": 2,
           "is_warmup": false,
-          "reps": 6,
+          "reps": 7,
           "weight": 50.0
         }
       ]
@@ -291,15 +291,15 @@
       ]
     },
     "latest": {
-      "date": "2026-12-10T20:17:13.823000+00:00",
-      "log_id": "5d672e70-c687-41d3-af2e-8828c5e43e4c",
+      "date": "2026-12-22T21:02:03.019000+00:00",
+      "log_id": "0ad6b19f-ce7d-46d3-9612-53c0f99dacaa",
       "metric_id": "16a02974-2807-4a5a-be6e-f06e75530cd0",
       "name_hint": null,
       "sets": [
         {
           "index": 1,
           "is_warmup": false,
-          "reps": 8,
+          "reps": 7,
           "weight": 35.0
         },
         {
@@ -573,15 +573,15 @@
       ]
     },
     "latest": {
-      "date": "2026-12-19T18:05:24.437000+00:00",
-      "log_id": "3487b890-a98b-46a0-9798-f3b56cf3e6b6",
+      "date": "2026-12-23T17:53:13.394000+00:00",
+      "log_id": "dfdf1429-c712-473f-b6e1-b7d56458ddaa",
       "metric_id": "2558766f-8f9a-49da-b336-b2c19c0446b8",
       "name_hint": null,
       "sets": [
         {
           "index": 1,
           "is_warmup": false,
-          "reps": 8,
+          "reps": 9,
           "weight": 70.0
         },
         {
@@ -589,6 +589,12 @@
           "is_warmup": false,
           "reps": 6,
           "weight": 70.0
+        },
+        {
+          "index": 3,
+          "is_warmup": false,
+          "reps": 5,
+          "weight": 55.0
         }
       ]
     },
@@ -751,15 +757,15 @@
       ]
     },
     "latest": {
-      "date": "2026-12-08T19:26:15.230000+00:00",
-      "log_id": "4841eb02-956a-4a95-8c8a-e166b46c329e",
+      "date": "2026-12-28T20:14:57.226000+00:00",
+      "log_id": "b79623dc-78e3-4c81-9081-f1efb37a5b0d",
       "metric_id": "312f0076-00f8-47a4-9365-38c80b99cb91",
       "name_hint": null,
       "sets": [
         {
           "index": 1,
           "is_warmup": false,
-          "reps": 9,
+          "reps": 7,
           "weight": 135.0
         },
         {
@@ -1143,8 +1149,8 @@
       ]
     },
     "latest": {
-      "date": "2026-11-28T15:42:18.662000+00:00",
-      "log_id": "f8091c20-6f31-4eea-8dca-0974fa067ba5",
+      "date": "2026-12-20T15:31:12.151000+00:00",
+      "log_id": "68132907-c930-4630-b7b0-ba961edadadf",
       "metric_id": "44a7d1b6-ac2e-4022-9afb-c935dc0bc553",
       "name_hint": null,
       "sets": [
@@ -1157,7 +1163,7 @@
         {
           "index": 2,
           "is_warmup": false,
-          "reps": 6,
+          "reps": 7,
           "weight": 105.0
         }
       ]
@@ -1186,15 +1192,15 @@
       ]
     },
     "latest": {
-      "date": "2026-12-19T18:05:24.437000+00:00",
-      "log_id": "3487b890-a98b-46a0-9798-f3b56cf3e6b6",
+      "date": "2026-12-23T17:53:13.394000+00:00",
+      "log_id": "dfdf1429-c712-473f-b6e1-b7d56458ddaa",
       "metric_id": "4a304d9a-9a7a-440f-bb9a-9fd5cde6b590",
       "name_hint": null,
       "sets": [
         {
           "index": 1,
           "is_warmup": false,
-          "reps": 8,
+          "reps": 9,
           "weight": 42.5
         },
         {
@@ -1278,21 +1284,21 @@
       ]
     },
     "latest": {
-      "date": "2026-12-08T19:26:15.230000+00:00",
-      "log_id": "4841eb02-956a-4a95-8c8a-e166b46c329e",
+      "date": "2026-12-28T20:14:57.226000+00:00",
+      "log_id": "b79623dc-78e3-4c81-9081-f1efb37a5b0d",
       "metric_id": "4b8c9374-ab32-4912-906a-202ef1b20ea6",
       "name_hint": null,
       "sets": [
         {
           "index": 1,
           "is_warmup": false,
-          "reps": 8,
+          "reps": 6,
           "weight": 60.0
         },
         {
           "index": 2,
           "is_warmup": false,
-          "reps": 7,
+          "reps": 6,
           "weight": 60.0
         },
         {
@@ -1327,22 +1333,28 @@
       ]
     },
     "latest": {
-      "date": "2026-12-18T18:53:48.493000+00:00",
-      "log_id": "4f13a45f-f14b-4769-9141-7b7ef1538022",
+      "date": "2026-12-28T20:14:57.226000+00:00",
+      "log_id": "b79623dc-78e3-4c81-9081-f1efb37a5b0d",
       "metric_id": "4bfc4dde-bd3d-4495-920d-eb646764e4de",
       "name_hint": null,
       "sets": [
         {
           "index": 1,
           "is_warmup": false,
-          "reps": 10,
-          "weight": 95.0
+          "reps": 8,
+          "weight": 135.0
         },
         {
           "index": 2,
           "is_warmup": false,
           "reps": 7,
-          "weight": 115.0
+          "weight": 155.0
+        },
+        {
+          "index": 3,
+          "is_warmup": false,
+          "reps": 6,
+          "weight": 155.0
         }
       ]
     },
@@ -1413,27 +1425,21 @@
       ]
     },
     "latest": {
-      "date": "2026-11-24T22:52:13.600000+00:00",
-      "log_id": "d3836a5a-5cf5-4748-943b-19792bfd3eb8",
+      "date": "2026-12-22T21:02:03.019000+00:00",
+      "log_id": "0ad6b19f-ce7d-46d3-9612-53c0f99dacaa",
       "metric_id": "6416d266-c84c-4aa6-a8b0-7582619c1bcb",
       "name_hint": null,
       "sets": [
         {
           "index": 1,
           "is_warmup": false,
-          "reps": 7,
+          "reps": 9,
           "weight": 50.0
         },
         {
           "index": 2,
           "is_warmup": false,
-          "reps": 8,
-          "weight": 50.0
-        },
-        {
-          "index": 3,
-          "is_warmup": false,
-          "reps": 6,
+          "reps": 7,
           "weight": 50.0
         }
       ]
@@ -1505,22 +1511,22 @@
       ]
     },
     "latest": {
-      "date": "2026-12-19T18:05:24.437000+00:00",
-      "log_id": "3487b890-a98b-46a0-9798-f3b56cf3e6b6",
+      "date": "2026-12-22T21:02:03.019000+00:00",
+      "log_id": "0ad6b19f-ce7d-46d3-9612-53c0f99dacaa",
       "metric_id": "6ae27da7-92b9-4af9-b2a9-e0afd827c188",
       "name_hint": null,
       "sets": [
         {
           "index": 1,
           "is_warmup": false,
-          "reps": 8,
-          "weight": 95.0
+          "reps": 6,
+          "weight": 100.0
         },
         {
           "index": 2,
           "is_warmup": false,
-          "reps": 6,
-          "weight": 95.0
+          "reps": 5,
+          "weight": 100.0
         }
       ]
     },
@@ -1732,8 +1738,8 @@
       ]
     },
     "latest": {
-      "date": "2026-11-22T17:10:01.918000+00:00",
-      "log_id": "acf58eea-08bc-4058-96a1-080d5e13035d",
+      "date": "2026-12-23T17:53:13.394000+00:00",
+      "log_id": "dfdf1429-c712-473f-b6e1-b7d56458ddaa",
       "metric_id": "75db1c00-2a25-4148-8898-0838aedf1573",
       "name_hint": null,
       "sets": [
@@ -1741,13 +1747,13 @@
           "index": 1,
           "is_warmup": false,
           "reps": 8,
-          "weight": 30.0
+          "weight": 32.5
         },
         {
           "index": 2,
           "is_warmup": false,
-          "reps": 8,
-          "weight": 30.0
+          "reps": 6,
+          "weight": 32.5
         }
       ]
     },
@@ -1830,8 +1836,8 @@
       ]
     },
     "latest": {
-      "date": "2026-12-18T18:53:48.493000+00:00",
-      "log_id": "4f13a45f-f14b-4769-9141-7b7ef1538022",
+      "date": "2026-12-28T20:14:57.226000+00:00",
+      "log_id": "b79623dc-78e3-4c81-9081-f1efb37a5b0d",
       "metric_id": "7d1df88e-8610-495b-83a3-d68aabbfee8a",
       "name_hint": null,
       "sets": [
@@ -1896,8 +1902,8 @@
   },
   "820ee004-4443-49d3-aeeb-50b0a53298dc": {
     "best": {
-      "date": "2026-10-13T23:15:18.294000+00:00",
-      "log_id": "43991dfa-570e-4246-8fed-57736cdfacdd",
+      "date": "2026-12-20T15:31:12.151000+00:00",
+      "log_id": "68132907-c930-4630-b7b0-ba961edadadf",
       "metric_id": "820ee004-4443-49d3-aeeb-50b0a53298dc",
       "name_hint": null,
       "sets": [
@@ -1916,8 +1922,8 @@
       ]
     },
     "latest": {
-      "date": "2026-12-10T20:17:13.823000+00:00",
-      "log_id": "5d672e70-c687-41d3-af2e-8828c5e43e4c",
+      "date": "2026-12-22T21:02:03.019000+00:00",
+      "log_id": "0ad6b19f-ce7d-46d3-9612-53c0f99dacaa",
       "metric_id": "820ee004-4443-49d3-aeeb-50b0a53298dc",
       "name_hint": null,
       "sets": [
@@ -2002,15 +2008,15 @@
       ]
     },
     "latest": {
-      "date": "2026-12-09T19:02:00.205000+00:00",
-      "log_id": "5f713b83-040f-4c33-9754-411f89632c82",
+      "date": "2026-12-22T21:02:03.019000+00:00",
+      "log_id": "0ad6b19f-ce7d-46d3-9612-53c0f99dacaa",
       "metric_id": "8dc8a29b-674b-43c9-bf6e-46b95f3414be",
       "name_hint": null,
       "sets": [
         {
           "index": 1,
           "is_warmup": false,
-          "reps": 7,
+          "reps": 8,
           "weight": 130.0
         },
         {
@@ -2137,27 +2143,27 @@
       ]
     },
     "latest": {
-      "date": "2026-12-10T20:17:13.823000+00:00",
-      "log_id": "5d672e70-c687-41d3-af2e-8828c5e43e4c",
+      "date": "2026-12-23T17:53:13.394000+00:00",
+      "log_id": "dfdf1429-c712-473f-b6e1-b7d56458ddaa",
       "metric_id": "91efd24a-9acc-40dd-8f7f-16a1ab175f33",
       "name_hint": null,
       "sets": [
         {
           "index": 1,
           "is_warmup": false,
-          "reps": 10,
+          "reps": 9,
           "weight": 45.0
         },
         {
           "index": 2,
           "is_warmup": false,
-          "reps": 8,
+          "reps": 7,
           "weight": 45.0
         },
         {
           "index": 3,
           "is_warmup": false,
-          "reps": 6,
+          "reps": 5,
           "weight": 45.0
         }
       ]
@@ -2241,15 +2247,15 @@
       ]
     },
     "latest": {
-      "date": "2026-12-10T20:17:13.823000+00:00",
-      "log_id": "5d672e70-c687-41d3-af2e-8828c5e43e4c",
+      "date": "2026-12-22T21:02:03.019000+00:00",
+      "log_id": "0ad6b19f-ce7d-46d3-9612-53c0f99dacaa",
       "metric_id": "93d038a6-92fc-484d-a948-9fad070ff5b1",
       "name_hint": null,
       "sets": [
         {
           "index": 1,
           "is_warmup": false,
-          "reps": 9,
+          "reps": 7,
           "weight": 160.0
         },
         {
@@ -2456,8 +2462,8 @@
       ]
     },
     "latest": {
-      "date": "2026-12-19T18:05:24.437000+00:00",
-      "log_id": "3487b890-a98b-46a0-9798-f3b56cf3e6b6",
+      "date": "2026-12-22T21:02:03.019000+00:00",
+      "log_id": "0ad6b19f-ce7d-46d3-9612-53c0f99dacaa",
       "metric_id": "a60fd1af-31d7-4235-92cd-57f76d1c39e9",
       "name_hint": null,
       "sets": [
@@ -2470,7 +2476,7 @@
         {
           "index": 2,
           "is_warmup": false,
-          "reps": 5,
+          "reps": 7,
           "weight": 150.0
         }
       ]
@@ -2744,22 +2750,22 @@
       ]
     },
     "latest": {
-      "date": "2025-09-23T17:03:31.537000+00:00",
-      "log_id": "0e85f056-5e88-4a2c-ad04-722257863123",
+      "date": "2026-12-28T20:14:57.226000+00:00",
+      "log_id": "b79623dc-78e3-4c81-9081-f1efb37a5b0d",
       "metric_id": "b2f5a2de-c684-4e94-a6e5-581e0695fcac",
       "name_hint": null,
       "sets": [
         {
           "index": 1,
           "is_warmup": false,
-          "reps": 8,
-          "weight": 155.0
+          "reps": 6,
+          "weight": 95.0
         },
         {
           "index": 2,
           "is_warmup": false,
-          "reps": 8,
-          "weight": 155.0
+          "reps": 6,
+          "weight": 115.0
         }
       ]
     },
@@ -3008,21 +3014,21 @@
       ]
     },
     "latest": {
-      "date": "2026-12-18T18:53:48.493000+00:00",
-      "log_id": "4f13a45f-f14b-4769-9141-7b7ef1538022",
+      "date": "2026-12-28T20:14:57.226000+00:00",
+      "log_id": "b79623dc-78e3-4c81-9081-f1efb37a5b0d",
       "metric_id": "bb94b95b-ecb0-4b90-94e3-8f6e557f774b",
       "name_hint": null,
       "sets": [
         {
           "index": 1,
           "is_warmup": false,
-          "reps": 8,
+          "reps": 7,
           "weight": 25.0
         },
         {
           "index": 2,
           "is_warmup": false,
-          "reps": 8,
+          "reps": 7,
           "weight": 25.0
         }
       ]
@@ -3278,8 +3284,8 @@
       ]
     },
     "latest": {
-      "date": "2026-12-18T18:53:48.493000+00:00",
-      "log_id": "4f13a45f-f14b-4769-9141-7b7ef1538022",
+      "date": "2026-12-28T20:14:57.226000+00:00",
+      "log_id": "b79623dc-78e3-4c81-9081-f1efb37a5b0d",
       "metric_id": "c9ef4e7a-2bec-41b1-8e62-b68dc6d81fb2",
       "name_hint": null,
       "sets": [
@@ -3287,13 +3293,13 @@
           "index": 1,
           "is_warmup": false,
           "reps": 8,
-          "weight": 140.0
+          "weight": 145.0
         },
         {
           "index": 2,
           "is_warmup": false,
-          "reps": 7,
-          "weight": 140.0
+          "reps": 6,
+          "weight": 145.0
         }
       ]
     },
@@ -3376,8 +3382,8 @@
       ]
     },
     "latest": {
-      "date": "2026-12-19T18:05:24.437000+00:00",
-      "log_id": "3487b890-a98b-46a0-9798-f3b56cf3e6b6",
+      "date": "2026-12-23T17:53:13.394000+00:00",
+      "log_id": "dfdf1429-c712-473f-b6e1-b7d56458ddaa",
       "metric_id": "caa35db9-e106-4915-840c-e7205f6e7228",
       "name_hint": null,
       "sets": [
@@ -3529,8 +3535,8 @@
       ]
     },
     "latest": {
-      "date": "2026-12-10T20:17:13.823000+00:00",
-      "log_id": "5d672e70-c687-41d3-af2e-8828c5e43e4c",
+      "date": "2026-12-23T17:53:13.394000+00:00",
+      "log_id": "dfdf1429-c712-473f-b6e1-b7d56458ddaa",
       "metric_id": "d153de06-151b-4e15-baab-356bc69f16a7",
       "name_hint": null,
       "sets": [
@@ -3543,7 +3549,7 @@
         {
           "index": 2,
           "is_warmup": false,
-          "reps": 3,
+          "reps": 5,
           "weight": 75.0
         }
       ]
@@ -3572,21 +3578,21 @@
       ]
     },
     "latest": {
-      "date": "2026-12-19T18:05:24.437000+00:00",
-      "log_id": "3487b890-a98b-46a0-9798-f3b56cf3e6b6",
+      "date": "2026-12-23T17:53:13.394000+00:00",
+      "log_id": "dfdf1429-c712-473f-b6e1-b7d56458ddaa",
       "metric_id": "d3f21789-0e0c-4c2a-a633-3617f383a11d",
       "name_hint": null,
       "sets": [
         {
           "index": 1,
           "is_warmup": false,
-          "reps": 7,
+          "reps": 8,
           "weight": 95.0
         },
         {
           "index": 2,
           "is_warmup": false,
-          "reps": 5,
+          "reps": 6,
           "weight": 95.0
         }
       ]
@@ -3834,54 +3840,42 @@
   },
   "fdf8dde4-9cb3-4e77-8b27-099973850f79": {
     "best": {
-      "date": "2026-12-10T20:17:13.823000+00:00",
-      "log_id": "5d672e70-c687-41d3-af2e-8828c5e43e4c",
+      "date": "2026-12-23T17:53:13.394000+00:00",
+      "log_id": "dfdf1429-c712-473f-b6e1-b7d56458ddaa",
       "metric_id": "fdf8dde4-9cb3-4e77-8b27-099973850f79",
       "name_hint": null,
       "sets": [
         {
           "index": 1,
           "is_warmup": false,
-          "reps": 14,
-          "weight": 7.5
+          "reps": 7,
+          "weight": 10.0
         },
         {
           "index": 2,
           "is_warmup": false,
-          "reps": 9,
-          "weight": 7.5
-        },
-        {
-          "index": 3,
-          "is_warmup": false,
-          "reps": 8,
-          "weight": 7.5
+          "reps": 7,
+          "weight": 10.0
         }
       ]
     },
     "latest": {
-      "date": "2026-12-10T20:17:13.823000+00:00",
-      "log_id": "5d672e70-c687-41d3-af2e-8828c5e43e4c",
+      "date": "2026-12-23T17:53:13.394000+00:00",
+      "log_id": "dfdf1429-c712-473f-b6e1-b7d56458ddaa",
       "metric_id": "fdf8dde4-9cb3-4e77-8b27-099973850f79",
       "name_hint": null,
       "sets": [
         {
           "index": 1,
           "is_warmup": false,
-          "reps": 14,
-          "weight": 7.5
+          "reps": 7,
+          "weight": 10.0
         },
         {
           "index": 2,
           "is_warmup": false,
-          "reps": 9,
-          "weight": 7.5
-        },
-        {
-          "index": 3,
-          "is_warmup": false,
-          "reps": 8,
-          "weight": 7.5
+          "reps": 7,
+          "weight": 10.0
         }
       ]
     },
