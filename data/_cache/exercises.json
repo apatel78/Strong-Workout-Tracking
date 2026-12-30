@@ -573,15 +573,15 @@
       ]
     },
     "latest": {
-      "date": "2026-12-23T17:53:13.394000+00:00",
-      "log_id": "dfdf1429-c712-473f-b6e1-b7d56458ddaa",
+      "date": "2026-12-30T01:31:11.880000+00:00",
+      "log_id": "d64fb567-5e84-4292-8591-b04b06f01f2b",
       "metric_id": "2558766f-8f9a-49da-b336-b2c19c0446b8",
       "name_hint": null,
       "sets": [
         {
           "index": 1,
           "is_warmup": false,
-          "reps": 9,
+          "reps": 8,
           "weight": 70.0
         },
         {
@@ -1192,15 +1192,15 @@
       ]
     },
     "latest": {
-      "date": "2026-12-23T17:53:13.394000+00:00",
-      "log_id": "dfdf1429-c712-473f-b6e1-b7d56458ddaa",
+      "date": "2026-12-30T01:31:11.880000+00:00",
+      "log_id": "d64fb567-5e84-4292-8591-b04b06f01f2b",
       "metric_id": "4a304d9a-9a7a-440f-bb9a-9fd5cde6b590",
       "name_hint": null,
       "sets": [
         {
           "index": 1,
           "is_warmup": false,
-          "reps": 9,
+          "reps": 10,
           "weight": 42.5
         },
         {
@@ -1425,15 +1425,15 @@
       ]
     },
     "latest": {
-      "date": "2026-12-22T21:02:03.019000+00:00",
-      "log_id": "0ad6b19f-ce7d-46d3-9612-53c0f99dacaa",
+      "date": "2026-12-30T01:31:11.880000+00:00",
+      "log_id": "d64fb567-5e84-4292-8591-b04b06f01f2b",
       "metric_id": "6416d266-c84c-4aa6-a8b0-7582619c1bcb",
       "name_hint": null,
       "sets": [
         {
           "index": 1,
           "is_warmup": false,
-          "reps": 9,
+          "reps": 8,
           "weight": 50.0
         },
         {
@@ -1511,21 +1511,21 @@
       ]
     },
     "latest": {
-      "date": "2026-12-22T21:02:03.019000+00:00",
-      "log_id": "0ad6b19f-ce7d-46d3-9612-53c0f99dacaa",
+      "date": "2026-12-30T01:31:11.880000+00:00",
+      "log_id": "d64fb567-5e84-4292-8591-b04b06f01f2b",
       "metric_id": "6ae27da7-92b9-4af9-b2a9-e0afd827c188",
       "name_hint": null,
       "sets": [
         {
           "index": 1,
           "is_warmup": false,
-          "reps": 6,
+          "reps": 7,
           "weight": 100.0
         },
         {
           "index": 2,
           "is_warmup": false,
-          "reps": 5,
+          "reps": 4,
           "weight": 100.0
         }
       ]
@@ -1652,15 +1652,15 @@
       ]
     },
     "latest": {
-      "date": "2026-12-19T18:05:24.437000+00:00",
-      "log_id": "3487b890-a98b-46a0-9798-f3b56cf3e6b6",
+      "date": "2026-12-30T01:31:11.880000+00:00",
+      "log_id": "d64fb567-5e84-4292-8591-b04b06f01f2b",
       "metric_id": "72b896d3-9fcd-4b30-9fa8-7df6292239a4",
       "name_hint": null,
       "sets": [
         {
           "index": 1,
           "is_warmup": false,
-          "reps": 8,
+          "reps": 9,
           "weight": 30.0
         },
         {
@@ -2462,21 +2462,21 @@
       ]
     },
     "latest": {
-      "date": "2026-12-22T21:02:03.019000+00:00",
-      "log_id": "0ad6b19f-ce7d-46d3-9612-53c0f99dacaa",
+      "date": "2026-12-30T01:31:11.880000+00:00",
+      "log_id": "d64fb567-5e84-4292-8591-b04b06f01f2b",
       "metric_id": "a60fd1af-31d7-4235-92cd-57f76d1c39e9",
       "name_hint": null,
       "sets": [
         {
           "index": 1,
           "is_warmup": false,
-          "reps": 9,
+          "reps": 8,
           "weight": 150.0
         },
         {
           "index": 2,
           "is_warmup": false,
-          "reps": 7,
+          "reps": 5,
           "weight": 150.0
         }
       ]
@@ -3382,8 +3382,8 @@
       ]
     },
     "latest": {
-      "date": "2026-12-23T17:53:13.394000+00:00",
-      "log_id": "dfdf1429-c712-473f-b6e1-b7d56458ddaa",
+      "date": "2026-12-30T01:31:11.880000+00:00",
+      "log_id": "d64fb567-5e84-4292-8591-b04b06f01f2b",
       "metric_id": "caa35db9-e106-4915-840c-e7205f6e7228",
       "name_hint": null,
       "sets": [
@@ -3396,7 +3396,7 @@
         {
           "index": 2,
           "is_warmup": false,
-          "reps": 6,
+          "reps": 5,
           "weight": 55.0
         }
       ]
@@ -3578,8 +3578,8 @@
       ]
     },
     "latest": {
-      "date": "2026-12-23T17:53:13.394000+00:00",
-      "log_id": "dfdf1429-c712-473f-b6e1-b7d56458ddaa",
+      "date": "2026-12-30T01:31:11.880000+00:00",
+      "log_id": "d64fb567-5e84-4292-8591-b04b06f01f2b",
       "metric_id": "d3f21789-0e0c-4c2a-a633-3617f383a11d",
       "name_hint": null,
       "sets": [
@@ -3592,7 +3592,7 @@
         {
           "index": 2,
           "is_warmup": false,
-          "reps": 6,
+          "reps": 5,
           "weight": 95.0
         }
       ]
