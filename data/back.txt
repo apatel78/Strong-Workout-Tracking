@@ -10,8 +10,8 @@ ARCHER PULL
     Set 2 ---- 8 reps ----- 35 lb
 
 CROSS BODY CABLE BACK
-  Latest Workout: 2026-12-20
-    Set 1 ---- 8 reps ----- 15.5 lb
+  Latest Workout: 2026-12-31
+    Set 1 ---- 7 reps ----- 15.5 lb
     Set 2 ---- 5 reps ----- 15.5 lb
   ---------
   Best Workout: 2026-12-20 (PR: 8 reps @ 15.5 lb)
@@ -64,8 +64,8 @@ LAT PULLOVER (CABLE)
     Set 2 ---- 7 reps ----- 40 lb
 
 LAT PULLOVER CABLE
-  Latest Workout: 2026-12-22
-    Set 1 ---- 7 reps ----- 35 lb
+  Latest Workout: 2026-12-31
+    Set 1 ---- 8 reps ----- 35 lb
     Set 2 ---- 7 reps ----- 35 lb
   ---------
   Best Workout: 2026-02-04 (PR: 8 reps @ 45 lb)
@@ -82,7 +82,7 @@ LAT PULLOVER MACHINE
     Set 2 ---- 7 reps ----- 130 lb
 
 MACHINE ROW UPPER
-  Latest Workout: 2026-12-20
+  Latest Workout: 2026-12-31
     Set 1 ---- 8 reps ----- 105 lb
     Set 2 ---- 7 reps ----- 105 lb
   ---------
